@@ -1,8 +1,78 @@
-# 가상환경 폴더
-myenv/
+# 1. IDE & 에디터 환경 (VSCode, PyCharm)
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
 
-# API 키 등 보안 파일 (이것도 절대 올라가면 안 됩니다!)
-.env
+# PyCharm (IntelliJ IDEA)
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
 
-# 파이썬 찌꺼기 파일들
+
+# 2. Python & 가상환경 (Virtual Environments)
+# Byte-compiled / optimized / DLL files
 __pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경 폴더 (가장 흔하게 쓰이는 이름들)
+venv/
+env/
+.venv/
+.env_python/
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# 3. 환경 변수 및 보안 키
+# AWS Key, DB 비밀번호 등이 들어가는 파일은 절대 커밋되면 안 됩니다.
+.env
+.env.*
+!.env.example  # 단, 팀원들을 위한 템플릿 파일은 예외로 허용
+
+
+# 4. Celery, Redis & 백엔드 임시 파일
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Redis
+dump.rdb
+
+# FastAPI / Pytest logs
+*.log
+
+
+# 5. 프로젝트 데이터 & 대용량 미디어 파일
+# 3D Scan & Raw Video
+*.mp4
+*.mov
+*.ply
+*.splat
+*.pt
+*.pth
+
+# S3 temporary folder
+uploads/
+results/
+data/
+
+
+# 6. OS file
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.cab
